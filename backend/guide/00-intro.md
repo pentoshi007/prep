@@ -149,4 +149,8 @@ Keep this diagram in your head. Every chapter fits somewhere in it.
 44. Interview Question Bank (95+ questions)
 45. Learning Roadmap for Indian fresher backend jobs
 
+**Part H: Final revision**
+
+46. The 8 areas every backend interview covers, with 51 questions answered (say-this answer, deeper detail with code, the trap follow-up, and where to revise): HTTP & REST, APIs & auth, databases & SQL, transactions & locks, caching, async & queues, scaling & reliability, security & testing
+
 \newpage
