@@ -1,0 +1,11 @@
+indicator,indicator_type,threat,confidence,source
+192.0.2.50,ip,C2 server (beacon),90,internal-ir
+192.0.2.80,ip,Exfiltration endpoint,80,internal-ir
+198.51.100.77,ip,SSH brute-force source,75,abuse-feed
+198.51.100.23,ip,Web scanner / SQLi,70,abuse-feed
+198.51.100.150,ip,RDP brute-force source,75,abuse-feed
+198.51.100.250,ip,Tor exit node,40,abuse-feed
+cdn-update-svc.com,domain,Malware download domain,85,phish-feed
+cloudsync-dns.net,domain,DNS tunnelling domain,80,internal-ir
+free-gift-cards.example,domain,Phishing site,60,phish-feed
+756e8254892a0af07e14c84b901a3f25e65d2de312505ce5a34baac4ef847fdc,sha256,Loader implant,95,internal-ir

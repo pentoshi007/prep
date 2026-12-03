@@ -1,0 +1,25 @@
+// Run these in the Azure Data Explorer query window (one command at a time, or select all + Run).
+// Then use Get data -> Local file -> existing table -> JSON to load each sentinel/<Table>.json file.
+
+.create-merge table CommonSecurityLog (TimeGenerated:datetime, DeviceVendor:string, DeviceProduct:string, Computer:string, DeviceAction:string, SourceIP:string, SourcePort:long, DestinationIP:string, DestinationPort:long, Protocol:string, SentBytes:long, ReceivedBytes:long, ApplicationProtocol:string, DeviceCustomString1:string, DeviceCustomString1Label:string, Activity:string)
+
+.create-merge table DnsEvents (TimeGenerated:datetime, Computer:string, ClientIP:string, Name:string, QueryType:string, ResultCode:long, IPAddresses:string, SubType:string)
+
+.create-merge table Event (TimeGenerated:datetime, Computer:string, EventLog:string, Source:string, EventID:long, EventLevelName:string, RenderedDescription:string, EventData:string)
+
+.create-merge table Nginx_CL (TimeGenerated:datetime, Computer:string, FilePath:string, RawData:string)
+
+.create-merge table SecurityEvent (TimeGenerated:datetime, Computer:string, EventID:long, Activity:string, Channel:string, EventSourceName:string, TargetUserName:string, TargetDomainName:string, LogonType:long, IpAddress:string, IpPort:string, WorkstationName:string, LogonProcessName:string, AuthenticationPackageName:string, SubjectUserName:string, TargetAccount:string, Account:string, LogonTypeName:string, Status:string, SubStatus:string, FailureReason:string, SubjectDomainName:string, NewProcessName:string, CommandLine:string, ParentProcessName:string, NewProcessId:string, TokenElevationType:string, SubjectAccount:string, Process:string, PrivilegeList:string, MemberName:string, TargetServerName:string, ProcessName:string, TaskName:string)
+
+.create-merge table SigninLogs (TimeGenerated:datetime, UserPrincipalName:string, UserDisplayName:string, IPAddress:string, Location:string, LocationDetails:dynamic, AppDisplayName:string, ClientAppUsed:string, ResultType:string, ResultDescription:string, DeviceDetail:dynamic, AuthenticationRequirement:string, ConditionalAccessStatus:string, UserAgent:string)
+
+.create-merge table Syslog (TimeGenerated:datetime, Computer:string, HostName:string, HostIP:string, Facility:string, SeverityLevel:string, ProcessName:string, ProcessID:long, SyslogMessage:string)
+
+.create-merge table Sysmon_CL (TimeGenerated:datetime, Computer:string, EventID:long, Channel:string, Image:string, CommandLine:string, ParentImage:string, ParentCommandLine:string, User:string, ProcessId:long, Hashes:string, IntegrityLevel:string, Protocol:string, SourceIp:string, SourcePort:long, DestinationIp:string, DestinationPort:long, QueryName:string, QueryResults:string, TargetFilename:string, EventType:string, TargetObject:string, Details:string, SourceImage:string, TargetImage:string, GrantedAccess:string, SourceProcessId:long, TargetProcessId:long, CallTrace:string)
+
+// Lookup tables (load lookups/*.csv with Get data -> CSV, 'first row is header')
+.create-merge table ThreatIntel (indicator:string, indicator_type:string, threat:string, confidence:long, source:string)
+
+.create-merge table Assets (host:string, ip:string, owner:string, department:string, criticality:string, os:string)
+
+.create-merge table Users (user:string, full_name:string, department:string, title:string, upn:string, is_admin:string, primary_host:string)
