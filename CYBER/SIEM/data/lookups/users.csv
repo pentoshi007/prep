@@ -1,0 +1,9 @@
+user,full_name,department,title,upn,is_admin,primary_host
+anita.sharma,Anita Sharma,Finance,Accounts Executive,anita.sharma@novatech.example,no,WS-ANITA
+rahul.verma,Rahul Verma,IT,System Administrator,rahul.verma@novatech.example,no,WS-RAHUL
+priya.nair,Priya Nair,HR,HR Manager,priya.nair@novatech.example,no,WS-PRIYA
+karan.mehta,Karan Mehta,Engineering,Software Developer,karan.mehta@novatech.example,no,WS-KARAN
+sneha.iyer,Sneha Iyer,Sales,Sales Lead,sneha.iyer@novatech.example,no,WS-SNEHA
+admin.it,Rahul Verma (admin),IT,Privileged account,admin.it@novatech.example,yes,WS-RAHUL
+svc_backup,Backup service,IT,Service account,,yes,WIN-FS01
+deploy,Deploy (linux),Engineering,CI deploy account,,no,web-prod-01

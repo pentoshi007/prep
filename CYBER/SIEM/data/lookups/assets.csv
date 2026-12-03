@@ -1,0 +1,10 @@
+host,ip,owner,department,criticality,os
+WS-ANITA,10.10.2.21,anita.sharma,Finance,medium,Windows 11
+WS-RAHUL,10.10.2.22,rahul.verma,IT,high,Windows 11
+WS-PRIYA,10.10.2.23,priya.nair,HR,medium,Windows 11
+WS-KARAN,10.10.2.24,karan.mehta,Engineering,medium,Windows 11
+WS-SNEHA,10.10.2.25,sneha.iyer,Sales,medium,Windows 11
+WIN-DC01,10.10.1.10,admin.it,IT,critical,Windows Server 2022
+WIN-FS01,10.10.1.20,admin.it,IT,critical,Windows Server 2022
+web-prod-01,10.10.3.10,rahul.verma,IT,high,Ubuntu 24.04
+db-prod-01,10.10.3.20,rahul.verma,IT,critical,Ubuntu 24.04

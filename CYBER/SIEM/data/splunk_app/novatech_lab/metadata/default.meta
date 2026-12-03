@@ -1,0 +1,4 @@
+# share everything in this app with all apps (global), readable by everyone
+[]
+access = read : [ * ], write : [ admin ]
+export = system
