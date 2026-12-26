@@ -1,0 +1,30 @@
+@page { size: A4; margin: 16mm 14mm 18mm 14mm; }
+html { font-family: "Inter", "DejaVu Sans", sans-serif; font-size: 10pt; line-height: 1.5; color: #1d2330; }
+body { margin: 0; }
+h1 { font-size: 21pt; color: #0b3d91; border-bottom: 3px solid #0b3d91; padding-bottom: 4px; margin-top: 0; page-break-before: always; }
+h1.title { page-break-before: avoid; }
+h2 { font-size: 14.5pt; color: #0b3d91; margin-top: 20px; border-bottom: 1px solid #c9d3e6; padding-bottom: 2px; }
+h3 { font-size: 12pt; color: #183a6b; margin-top: 16px; }
+h4 { font-size: 10.5pt; color: #183a6b; }
+h2, h3, h4 { page-break-after: avoid; break-after: avoid; }
+p, li { orphans: 3; widows: 3; }
+code { font-family: "DejaVu Sans Mono", monospace; font-size: 8.6pt; background: #eef2f8; padding: 0 3px; border-radius: 3px; }
+pre { background: #f5f7fb; border: 1px solid #d5dceb; border-left: 4px solid #0b3d91; border-radius: 4px; padding: 7px 9px;
+      white-space: pre-wrap; word-break: break-word; font-size: 8.2pt; line-height: 1.38; page-break-inside: avoid; }
+pre code { background: none; padding: 0; font-size: inherit; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0 12px; font-size: 8.6pt; page-break-inside: auto; }
+tr { page-break-inside: avoid; }
+th { background: #0b3d91; color: #fff; text-align: left; padding: 4px 6px; }
+th, td { min-width: 20px; }
+td { border: 1px solid #d5dceb; padding: 3px 6px; vertical-align: top; word-break: break-word; }
+tr:nth-child(even) td { background: #f6f8fc; }
+blockquote { margin: 10px 0; padding: 6px 12px; background: #fff8e1; border-left: 4px solid #f0a500; color: #3d3320; }
+a { color: #0b3d91; text-decoration: none; }
+.cover { height: 250mm; display: flex; flex-direction: column; justify-content: center; text-align: center; }
+.cover h1 { border: none; font-size: 30pt; page-break-before: avoid; }
+.cover .sub { font-size: 14pt; color: #444; }
+.cover .meta { margin-top: 30px; color: #666; }
+nav#TOC { page-break-after: always; }
+nav#TOC ul { list-style: none; padding-left: 14px; }
+nav#TOC > ul > li { margin-top: 6px; font-weight: 600; }
+nav#TOC > ul > li > ul > li { font-weight: 400; }

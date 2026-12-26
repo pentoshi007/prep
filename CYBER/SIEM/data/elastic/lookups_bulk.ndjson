@@ -1,0 +1,38 @@
+{"index": {"_index": "novatech-threatintel"}}
+{"indicator": "192.0.2.50", "indicator_type": "ip", "threat": "C2 server (beacon)", "confidence": 90, "source": "internal-ir"}
+{"index": {"_index": "novatech-threatintel"}}
+{"indicator": "192.0.2.80", "indicator_type": "ip", "threat": "Exfiltration endpoint", "confidence": 80, "source": "internal-ir"}
+{"index": {"_index": "novatech-threatintel"}}
+{"indicator": "198.51.100.77", "indicator_type": "ip", "threat": "SSH brute-force source", "confidence": 75, "source": "abuse-feed"}
+{"index": {"_index": "novatech-threatintel"}}
+{"indicator": "198.51.100.23", "indicator_type": "ip", "threat": "Web scanner / SQLi", "confidence": 70, "source": "abuse-feed"}
+{"index": {"_index": "novatech-threatintel"}}
+{"indicator": "198.51.100.150", "indicator_type": "ip", "threat": "RDP brute-force source", "confidence": 75, "source": "abuse-feed"}
+{"index": {"_index": "novatech-threatintel"}}
+{"indicator": "198.51.100.250", "indicator_type": "ip", "threat": "Tor exit node", "confidence": 40, "source": "abuse-feed"}
+{"index": {"_index": "novatech-threatintel"}}
+{"indicator": "cdn-update-svc.com", "indicator_type": "domain", "threat": "Malware download domain", "confidence": 85, "source": "phish-feed"}
+{"index": {"_index": "novatech-threatintel"}}
+{"indicator": "cloudsync-dns.net", "indicator_type": "domain", "threat": "DNS tunnelling domain", "confidence": 80, "source": "internal-ir"}
+{"index": {"_index": "novatech-threatintel"}}
+{"indicator": "free-gift-cards.example", "indicator_type": "domain", "threat": "Phishing site", "confidence": 60, "source": "phish-feed"}
+{"index": {"_index": "novatech-threatintel"}}
+{"indicator": "756e8254892a0af07e14c84b901a3f25e65d2de312505ce5a34baac4ef847fdc", "indicator_type": "sha256", "threat": "Loader implant", "confidence": 95, "source": "internal-ir"}
+{"index": {"_index": "novatech-assets"}}
+{"host.name": "WS-ANITA", "host.ip": "10.10.2.21", "owner": "anita.sharma", "department": "Finance", "criticality": "medium", "os": "Windows 11"}
+{"index": {"_index": "novatech-assets"}}
+{"host.name": "WS-RAHUL", "host.ip": "10.10.2.22", "owner": "rahul.verma", "department": "IT", "criticality": "high", "os": "Windows 11"}
+{"index": {"_index": "novatech-assets"}}
+{"host.name": "WS-PRIYA", "host.ip": "10.10.2.23", "owner": "priya.nair", "department": "HR", "criticality": "medium", "os": "Windows 11"}
+{"index": {"_index": "novatech-assets"}}
+{"host.name": "WS-KARAN", "host.ip": "10.10.2.24", "owner": "karan.mehta", "department": "Engineering", "criticality": "medium", "os": "Windows 11"}
+{"index": {"_index": "novatech-assets"}}
+{"host.name": "WS-SNEHA", "host.ip": "10.10.2.25", "owner": "sneha.iyer", "department": "Sales", "criticality": "medium", "os": "Windows 11"}
+{"index": {"_index": "novatech-assets"}}
+{"host.name": "WIN-DC01", "host.ip": "10.10.1.10", "owner": "admin.it", "department": "IT", "criticality": "critical", "os": "Windows Server 2022"}
+{"index": {"_index": "novatech-assets"}}
+{"host.name": "WIN-FS01", "host.ip": "10.10.1.20", "owner": "admin.it", "department": "IT", "criticality": "critical", "os": "Windows Server 2022"}
+{"index": {"_index": "novatech-assets"}}
+{"host.name": "web-prod-01", "host.ip": "10.10.3.10", "owner": "rahul.verma", "department": "IT", "criticality": "high", "os": "Ubuntu 24.04"}
+{"index": {"_index": "novatech-assets"}}
+{"host.name": "db-prod-01", "host.ip": "10.10.3.20", "owner": "rahul.verma", "department": "IT", "criticality": "critical", "os": "Ubuntu 24.04"}

@@ -1,0 +1,10 @@
+{
+  "SecurityEvent":     {"dcr_id": "dcr-00000000000000000000000000000000", "stream": "Custom-SecurityEvent_CL"},
+  "Syslog":            {"dcr_id": "dcr-00000000000000000000000000000000", "stream": "Custom-Syslog_CL"},
+  "CommonSecurityLog": {"dcr_id": "dcr-00000000000000000000000000000000", "stream": "Custom-CommonSecurityLog_CL"},
+  "DnsEvents":         {"dcr_id": "dcr-00000000000000000000000000000000", "stream": "Custom-DnsEvents_CL"},
+  "SigninLogs":        {"dcr_id": "dcr-00000000000000000000000000000000", "stream": "Custom-SigninLogs_CL"},
+  "Sysmon_CL":         {"dcr_id": "dcr-00000000000000000000000000000000", "stream": "Custom-Sysmon_CL"},
+  "Nginx_CL":          {"dcr_id": "dcr-00000000000000000000000000000000", "stream": "Custom-Nginx_CL"},
+  "Event":             {"dcr_id": "dcr-00000000000000000000000000000000", "stream": "Custom-Event_CL"}
+}
